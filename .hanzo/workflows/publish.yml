@@ -7,7 +7,7 @@ name: Publish
 on:
   push:
     branches: [main]
-    paths: ['packages/core/**', '.github/workflows/publish.yml']
+    paths: ['packages/core/**', '.hanzo/workflows/publish.yml']
   workflow_dispatch:
 
 concurrency:
